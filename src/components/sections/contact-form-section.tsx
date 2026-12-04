@@ -1,9 +1,9 @@
 "use client";
 
-import { Container } from "@/components/layout/container";
 import { useState, FormEvent } from "react";
-import { Info, Check } from "lucide-react";
-import { whatsappUrl } from "@/lib/site";
+import { Check, Info, Mail, MessageCircle } from "lucide-react";
+import { Container } from "@/components/layout/container";
+import { siteConfig, whatsappUrl } from "@/lib/site";
 
 const MESSAGE_INCLUDES = [
   "Your device type and model.",
@@ -96,16 +96,90 @@ export function ContactFormSection() {
       className="border-b border-[#0B0E2C]/10 bg-transparent py-10 sm:py-16 lg:py-24"
     >
       <Container>
-        <div className="grid gap-4 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="mx-auto max-w-3xl text-center">
+          <h2 className="text-[26px] font-bold leading-[1.2] tracking-tight text-[#0B0E2C] sm:text-[38px] sm:leading-[1.12] lg:text-[44px]">
+            Contact Sky Glass{" "}
+            <span className="text-gradient-brand">IPTV</span>
+          </h2>
+          <p className="mt-4 text-[14px] leading-[1.6] text-[#5C607A] sm:mt-5 sm:text-base sm:leading-[1.75]">
+            Choose your preferred contact method and explain what you need help
+            with. Include the relevant details so our team can direct your
+            enquiry to the right support area.
+          </p>
+        </div>
+
+        <div className="mt-8 grid gap-5 sm:mt-10 md:grid-cols-2 lg:gap-6">
+          <article className="flex flex-col glass-card p-5 sm:p-8">
+            <div className="flex items-center gap-3">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[16px] bg-[#E91E8C]/10 text-[#E91E8C]">
+                <MessageCircle className="h-5 w-5" strokeWidth={1.75} aria-hidden />
+              </div>
+              <h3 className="text-[19px] font-bold text-[#0B0E2C] sm:text-[22px]">
+                WhatsApp Support
+              </h3>
+            </div>
+            <p className="mt-3 text-[14px] leading-[1.65] text-[#5C607A] sm:text-[15px]">
+              For subscription questions, free trial requests, installation
+              guidance and technical support, contact us through WhatsApp.
+            </p>
+            <p className="mt-3 text-[14px] font-semibold text-[#0B0E2C] sm:text-[15px]">
+              WhatsApp Number: {siteConfig.phone}
+            </p>
+            <div className="mt-auto pt-5">
+              <a
+                href={whatsappUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[20px] bg-gradient-brand px-5 py-2.5 text-[13px] font-semibold text-white transition-opacity hover:opacity-90 sm:text-[14px]"
+              >
+                <MessageCircle className="h-4 w-4 shrink-0" strokeWidth={2} aria-hidden />
+                <span>Message Us on WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <article className="flex flex-col glass-card p-5 sm:p-8">
+            <div className="flex items-center gap-3">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[16px] bg-[#7B2FFF]/10 text-[#7B2FFF]">
+                <Mail className="h-5 w-5" strokeWidth={1.75} aria-hidden />
+              </div>
+              <h3 className="text-[19px] font-bold text-[#0B0E2C] sm:text-[22px]">
+                Email Support
+              </h3>
+            </div>
+            <p className="mt-3 text-[14px] leading-[1.65] text-[#5C607A] sm:text-[15px]">
+              Prefer to explain your issue in more detail? Send your enquiry by
+              email.
+            </p>
+            <p className="mt-3 text-[14px] font-semibold text-[#0B0E2C] sm:text-[15px]">
+              Email:{" "}
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="text-[#7B2FFF] hover:underline"
+              >
+                {siteConfig.email}
+              </a>
+            </p>
+            <p className="mt-3 text-[13px] leading-[1.6] text-[#5C607A] sm:text-[14px]">
+              You can use email for subscription enquiries, technical questions,
+              reseller requests, renewal assistance and general account support.
+            </p>
+          </article>
+        </div>
+
+        <div className="mt-8 grid gap-4 sm:mt-12 sm:gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-7">
             <div className="glass-card p-5 sm:p-10">
-              <h2 className="text-[26px] font-bold text-[#0B0E2C] sm:text-[32px]">
+              <h3 className="text-[22px] font-bold text-[#0B0E2C] sm:text-[28px]">
                 Send Your{" "}
                 <span className="text-gradient-brand">Enquiry</span>
-              </h2>
+              </h3>
 
-              <form className="mt-5 space-y-4 sm:mt-8 sm:space-y-6" onSubmit={handleSubmit}>
-                <div className="grid gap-3.5 sm:gap-6 sm:grid-cols-2">
+              <form
+                className="mt-5 space-y-4 sm:mt-8 sm:space-y-6"
+                onSubmit={handleSubmit}
+              >
+                <div className="grid gap-3.5 sm:grid-cols-2 sm:gap-6">
                   <div>
                     <label
                       htmlFor="contact-name"
@@ -142,7 +216,7 @@ export function ContactFormSection() {
                   </div>
                 </div>
 
-                <div className="grid gap-3.5 sm:gap-6 sm:grid-cols-2">
+                <div className="grid gap-3.5 sm:grid-cols-2 sm:gap-6">
                   <div>
                     <label
                       htmlFor="contact-phone"
@@ -200,7 +274,9 @@ export function ContactFormSection() {
                     <option value="">Tell us which device you use.</option>
                     <option value="firestick">Firestick or Fire TV</option>
                     <option value="android_tv">Android TV or Google TV</option>
-                    <option value="android_mobile">Android Phone or Tablet</option>
+                    <option value="android_mobile">
+                      Android Phone or Tablet
+                    </option>
                     <option value="samsung_tv">Samsung Smart TV</option>
                     <option value="lg_tv">LG Smart TV</option>
                     <option value="apple_tv">Apple TV</option>

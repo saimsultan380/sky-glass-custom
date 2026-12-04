@@ -13,24 +13,74 @@ export type FaqItem = {
 
 const HOMEPAGE_FAQS: FaqItem[] = [
   {
-    id: "satellite-dish",
-    q: "Do I need a satellite dish?",
-    a: "No. You need an internet connection and a compatible app or player.",
+    id: "what-is-sky-glass-iptv",
+    q: "1. What is Sky Glass IPTV?",
+    a: "Sky Glass IPTV is an independent internet-based television service that provides access to available live TV channels, sports, movies, and on-demand entertainment through compatible devices and IPTV players.",
   },
   {
-    id: "official-sky",
-    q: "Is Sky Glass IPTV the official Sky Glass TV service?",
-    a: "No. This is an independent service and is not affiliated with the official Sky Glass product.",
+    id: "how-does-it-work",
+    q: "2. How does Skyglass IPTV work?",
+    a: "Skyglass IPTV uses an internet connection to deliver available television content. Choose a subscription, install a compatible IPTV player, enter your login details, and browse the available channels.",
   },
   {
-    id: "same-channels",
-    q: "Does every plan contain the same individual channels?",
-    a: "Do not assume that it does. The cards show the same types of catalogue content. Ask support to confirm current individual channels, titles and the differences between Standard and Premium.",
+    id: "subscription-cost",
+    q: "3. How much does a Sky Glass IPTV subscription cost?",
+    a: "Our Sky Glass IPTV subscription plans start at £12 for one month. We also offer three months for £20, six months for £30, and twelve months for £45.",
   },
   {
-    id: "two-people",
-    q: "Can two people watch at once?",
-    a: "Only if your plan includes the required number of simultaneous connections. Confirm this before ordering.",
+    id: "free-trial",
+    q: "4. Does Sky Glass IPTV offer a free trial?",
+    a: "Yes, you can request a 24-hour Sky Glass IPTV free trial. Use it to explore available channels, check device compatibility, and test streaming performance before choosing a paid subscription.",
+  },
+  {
+    id: "uk-channels",
+    q: "5. Can I watch UK channels with Sky Glass IPTV?",
+    a: "Yes, you can explore available British channels, including BBC, ITV, Channel 4, Sky News, entertainment channels, and other UK television options, depending on your subscription.",
+  },
+  {
+    id: "premier-league-sports",
+    q: "6. Can I watch Premier League and other sports on Sky Glass IPTV?",
+    a: "You can explore available sports coverage, including Premier League, Champions League, cricket, boxing, UFC, Formula 1, rugby, and tennis. Channel and event availability may vary.",
+  },
+  {
+    id: "supported-devices",
+    q: "7. Which devices support Sky Glass IPTV?",
+    a: "Sky Glass IPTV supports compatible Firestick, Android TV, Smart TVs, Android phones, iPhone, iPad, Windows, Mac, MAG Box, Enigma2, and other supported devices.",
+  },
+  {
+    id: "best-iptv-player",
+    q: "8. Which IPTV player is best for Sky Glass IPTV?",
+    a: "Popular IPTV players include IPTV Smarters Pro, TiviMate, XCIPTV, IBO Player, Smart IPTV, and OTT Navigator. Choose one that supports your device and subscription login format.",
+  },
+  {
+    id: "samsung-lg-smart-tvs",
+    q: "9. Can I use Sky Glass IPTV on Samsung and LG Smart TVs?",
+    a: "Yes, you can use compatible IPTV applications on supported Samsung and LG Smart TVs. App availability depends on your television model, operating system, and region.",
+  },
+  {
+    id: "hd-4k-streaming",
+    q: "10. Does Sky Glass IPTV support HD and 4K streaming?",
+    a: "Sky Glass IPTV offers available HD, Full HD, and 4K streaming options. Actual picture quality depends on the content source, IPTV player, device capabilities, and internet connection.",
+  },
+  {
+    id: "install-firestick",
+    q: "11. How do I install Sky Glass IPTV on Firestick?",
+    a: "Install a compatible IPTV player on your Firestick, open the application, enter your supplied subscription details, and allow the playlist to load. Follow the relevant device installation guide for assistance.",
+  },
+  {
+    id: "movies-series",
+    q: "12. Does Sky Glass IPTV include movies and TV series?",
+    a: "You can explore available on-demand movies, TV series, documentaries, and entertainment through compatible IPTV players. The content library depends on your selected package.",
+  },
+  {
+    id: "become-reseller",
+    q: "13. How can I become a Sky Glass IPTV reseller?",
+    a: "You can join our Sky Glass IPTV reseller programme by requesting access to the reseller panel. The starting requirement is 120 credits, which you can use to manage eligible customer subscriptions.",
+  },
+  {
+    id: "reseller-credit-system",
+    q: "14. How does the Sky Glass IPTV reseller credit system work?",
+    a: "The reseller panel uses one credit for each month of customer subscription time. For example, three months require three credits, while twelve months require twelve credits. Unused credits do not expire.",
   },
 ];
 
@@ -186,11 +236,11 @@ export function FaqSection() {
   return (
     <FaqAccordionSection
       faqs={HOMEPAGE_FAQS}
-      defaultOpenId="satellite-dish"
+      defaultOpenId="what-is-sky-glass-iptv"
       title={
         <>
-          Homepage{" "}
-          <span className="text-gradient-brand">FAQs</span>
+          Frequently Asked{" "}
+          <span className="text-gradient-brand">Questions</span>
         </>
       }
       description=""

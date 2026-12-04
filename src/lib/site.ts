@@ -13,7 +13,7 @@ export const siteConfig = {
   shortName: "Sky Glass",
   tagline: "IPTV Subscription For UK",
   description:
-    "Explore Sky Glass IPTV subscriptions for UK viewers. Compare plans, check supported devices, request a 24-hour trial and get help with installation.",
+    "Buy Premium Sky Glass IPTV. Get a Sky Glass IPTV subscription, 24-hour free trial, reseller panel & compatible devices for live TV, sports, movies and series",
   /** Production origin — always non-www, no trailing slash */
   siteUrl: "https://skyglass-iptv.co",
   email: "support@skyglass-iptv.co",
@@ -238,12 +238,12 @@ export function breadcrumbJsonLd(crumbs: BreadcrumbCrumb[]) {
 
 /** Exact SERP titles (shown in Google + browser tab) */
 export const pageTitles = {
-  home: "Sky Glass IPTV | IPTV Subscription For UK",
+  home: "Sky Glass IPTV: Buy Premium Skyglass IPTV Subscription in UK",
   subscriptionPlans: "Sky Glass Subscription UK | IPTV Plans & Pricing",
   installationGuide: "Sky Glass App Download & Installation Guide UK",
   resellerPanel: "IPTV Reseller Panel UK | Credits & Account Management",
   blog: "Sky Glass IPTV Blog | Guides & Updates",
-  contactUs: "Sky Glass IPTV Support UK | Setup & Account Help",
+  contactUs: "Contact Sky Glass IPTV Support for Account Activation & Setup",
 } as const;
 
 export const pageDescriptions = {
@@ -256,7 +256,7 @@ export const pageDescriptions = {
     "Learn about the Sky Glass IPTV reseller panel for UK customers. Start with 120 credits, manage subscriptions and renewals, and use credits with no time limit.",
   blog: "Read Sky Glass IPTV guides and updates for UK viewers, including setup tips, plan advice and device help.",
   contactUs:
-    "Contact Sky Glass IPTV support for UK subscription questions, app installation, account details, playback, renewals and reseller enquiries.",
+    "Contact Sky Glass IPTV for Sky Glass app download, 24-hour free trial, subscription help, installation, troubleshooting, renewals and reseller enquiries.",
 } as const;
 
 export const siteMetadataBase = {

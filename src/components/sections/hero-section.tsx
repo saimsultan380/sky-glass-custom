@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {
   Clock,
+  Headphones,
   Tag,
   Layers,
   Monitor,
@@ -9,6 +10,7 @@ import {
 import { Container } from "@/components/layout/container";
 import { BlurReveal } from "@/components/animation/blur-reveal";
 import { HeroMedia } from "@/components/hero-media";
+import { siteRoutes } from "@/lib/routes";
 import { whatsappFreeTrialUrl } from "@/lib/site";
 
 const TRUST_ITEMS = [
@@ -20,56 +22,86 @@ const TRUST_ITEMS = [
 export function HeroSection() {
   return (
     <section data-hero className="relative bg-transparent pt-4 sm:pt-6">
-      <Container className="pb-5 pt-2 sm:pb-12 sm:pt-8 lg:pb-16 lg:pt-12" animate={false}>
+      <Container
+        className="pb-5 pt-2 sm:pb-12 sm:pt-8 lg:pb-16 lg:pt-12"
+        animate={false}
+      >
         <div className="grid items-center gap-4 sm:gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-10 xl:gap-14">
           <div className="order-1 min-w-0">
             <BlurReveal
               as="h1"
               variant="hero"
-              className="max-w-[640px] text-[24px] font-bold leading-[1.18] tracking-tight text-[#0B0E2C] sm:text-4xl sm:leading-[1.12] md:text-[42px] lg:text-[46px]"
+              className="max-w-[660px] text-[24px] font-bold leading-[1.18] tracking-tight text-[#0B0E2C] sm:text-4xl sm:leading-[1.12] md:text-[42px] lg:text-[44px]"
             >
-              Sky Glass IPTV | IPTV Subscription For{" "}
-              <span className="text-gradient-brand">UK</span>
+              Sky Glass IPTV | Buy Premium Skyglass IPTV Subscription &amp; Get{" "}
+              <span className="text-gradient-brand">IPTV UK Streaming</span>
             </BlurReveal>
 
             <BlurReveal variant="text" delay={0.1}>
-              <div className="mt-3 max-w-[560px] space-y-2 text-[13px] leading-[1.55] text-[#5C607A] sm:mt-6 sm:space-y-3 sm:text-base sm:leading-[1.75]">
+              <div className="mt-3 max-w-[580px] space-y-2 text-[13px] leading-[1.55] text-[#5C607A] sm:mt-6 sm:space-y-3 sm:text-base sm:leading-[1.75]">
                 <p>
-                  Choose a subscription that fits how you watch. Sky Glass IPTV
-                  provides access to the live TV and on-demand categories
-                  available in your selected package through a compatible device
-                  and player.
+                  Discover Sky Glass IPTV and enjoy a convenient way to explore
+                  live TV, sports, movies, news, and on-demand entertainment in
+                  the UK. Browse available channels, including BBC, ITV, Channel
+                  4, Sky Sports, TNT Sports, and more, subject to package
+                  availability.
                 </p>
                 <p>
-                  If you are new to the service, start with your device. Check
-                  the content you want, compare the subscription periods and
-                  request a 24-hour trial before choosing a longer plan.
+                  Skyglass IPTV brings together different entertainment
+                  categories through a compatible IPTV player and an internet
+                  connection.
+                </p>
+                <p>
+                  On official IPTV Sky Glass, you can explore flexible Sky
+                  Glass subscription options, request a 24-hour free trial, and
+                  find installation guidance for Firestick, Smart TVs, Android,
+                  iOS, iPhone, Windows, MAG Box, Enigma2, and other compatible
+                  devices.
+                </p>
+                <p>
+                  Compare our Sky Glass IPTV subscription plans, check device
+                  compatibility, and choose an option that suits your viewing
+                  needs.
                 </p>
               </div>
             </BlurReveal>
 
             <BlurReveal variant="cta" delay={0.18}>
-              <div className="mt-4 grid grid-cols-2 gap-2.5 sm:mt-8 sm:flex sm:flex-row sm:items-start sm:gap-4">
+              <div className="mt-4 flex flex-col gap-2.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
                 <Link
                   href="#plans"
-                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-1.5 rounded-[20px] bg-gradient-brand px-2 py-2.5 text-center text-[11px] font-semibold leading-snug text-white sm:min-h-[48px] sm:w-auto sm:gap-2 sm:px-6 sm:py-3 sm:text-left sm:text-[14px] sm:leading-normal"
+                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[20px] bg-gradient-brand px-5 py-2.5 text-center text-[13px] font-semibold text-white sm:w-auto sm:text-[14px]"
                 >
-                  <Tag className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" strokeWidth={2} aria-hidden />
-                  <span>View Subscription Plans</span>
+                  <Tag className="h-4 w-4 shrink-0" strokeWidth={2} aria-hidden />
+                  <span>View IPTV Subscription Plans</span>
+                </Link>
+
+                <Link
+                  href={siteRoutes.contact}
+                  className="border-gradient-brand inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[20px] px-5 py-2.5 text-center text-[13px] font-semibold sm:w-auto sm:text-[14px]"
+                >
+                  <Headphones
+                    className="h-4 w-4 shrink-0 text-[#7B2FFF]"
+                    strokeWidth={2}
+                    aria-hidden
+                  />
+                  <span className="text-gradient-brand">Contact Us</span>
                 </Link>
 
                 <a
                   href={whatsappFreeTrialUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="border-gradient-brand inline-flex min-h-[48px] w-full items-center justify-center gap-1.5 rounded-[20px] px-2 py-2.5 text-center text-[11px] font-semibold leading-snug sm:min-h-[48px] sm:w-auto sm:gap-2 sm:px-6 sm:py-3 sm:text-left sm:text-[14px] sm:leading-normal"
+                  className="border-gradient-brand inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[20px] px-5 py-2.5 text-center text-[13px] font-semibold sm:w-auto sm:text-[14px]"
                 >
                   <Clock
-                    className="h-3.5 w-3.5 shrink-0 text-[#7B2FFF] sm:h-4 sm:w-4"
+                    className="h-4 w-4 shrink-0 text-[#7B2FFF]"
                     strokeWidth={2}
                     aria-hidden
                   />
-                  <span className="text-gradient-brand">Request a 24-Hour Trial</span>
+                  <span className="text-gradient-brand">
+                    Get Sky Glass IPTV Free Trial
+                  </span>
                 </a>
               </div>
             </BlurReveal>
@@ -86,7 +118,11 @@ export function HeroSection() {
           </BlurReveal>
         </div>
 
-        <BlurReveal variant="card" delay={0.24} className="mt-4 sm:mt-10 lg:mt-14">
+        <BlurReveal
+          variant="card"
+          delay={0.24}
+          className="mt-4 sm:mt-10 lg:mt-14"
+        >
           <ul className="grid grid-cols-3 divide-x divide-[#0B0E2C]/10 overflow-hidden rounded-[20px]">
             {TRUST_ITEMS.map((item) => {
               const Icon = item.icon;

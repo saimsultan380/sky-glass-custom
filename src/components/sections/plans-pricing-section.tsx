@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, Headphones, Tag } from "lucide-react";
 import { Container } from "@/components/layout/container";
 import { cn } from "@/lib/utils";
 import { whatsappPlanEnquiryUrl } from "@/lib/site";
@@ -27,16 +27,40 @@ export function PlansPricingSection() {
       <Container className="py-10 sm:py-16 lg:py-24">
         <div className="mx-auto max-w-4xl text-center">
           <h2 className="text-[26px] leading-[1.2] font-bold tracking-tight text-[#0B0E2C] sm:text-[38px] sm:leading-[1.12] lg:text-[44px]">
-            Sky Glass IPTV Subscription{" "}
+            Best Sky Glass IPTV Subscription Plan &amp;{" "}
             <span className="text-gradient-brand">Pricing</span>
           </h2>
           <p className="mx-auto mt-4 max-w-3xl text-[14px] leading-[1.6] text-[#5C607A] sm:mt-6 sm:text-base sm:leading-[1.8]">
-            Choose a duration below. Each card lists the same catalogue
-            categories; the subscription period changes how long your access
-            lasts. Standard and Premium can differ in the breadth of content and
+            Explore our affordable Sky Glass IPTV subscription plans with
+            flexible options for every budget. Choose from 1, 3, 6, or 12-month
+            packages and enjoy access to available live TV, sports, movies, and
+            entertainment across compatible devices.
+          </p>
+          <p className="mx-auto mt-3 max-w-3xl text-[14px] leading-[1.6] text-[#5C607A] sm:mt-4 sm:text-base sm:leading-[1.8]">
+            Standard and Premium can differ in the breadth of content and
             available features, so confirm the current package details before
             ordering.
           </p>
+          <div className="mt-5 flex flex-col justify-center gap-3 sm:mt-7 sm:flex-row sm:gap-4">
+            <Link
+              href={siteRoutes.plans}
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[20px] bg-gradient-brand px-6 py-2.5 text-[13px] font-semibold text-white sm:min-h-[48px] sm:text-[14px]"
+            >
+              <Tag className="h-4 w-4 shrink-0" strokeWidth={2} aria-hidden />
+              <span>View Skyglass IPTV Pricing</span>
+            </Link>
+            <Link
+              href={siteRoutes.contact}
+              className="border-gradient-brand inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[20px] px-6 py-2.5 text-[13px] font-semibold sm:min-h-[48px] sm:text-[14px]"
+            >
+              <Headphones
+                className="h-4 w-4 shrink-0 text-[#7B2FFF]"
+                strokeWidth={2}
+                aria-hidden
+              />
+              <span className="text-gradient-brand">Contact Us</span>
+            </Link>
+          </div>
         </div>
 
         <div className="mt-5 flex justify-center sm:mt-10">

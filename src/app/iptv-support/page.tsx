@@ -4,6 +4,7 @@ import { ContactHero } from "@/components/sections/contact-hero";
 import { ContactHelpOptions } from "@/components/sections/contact-help-options";
 import { ContactFormSection } from "@/components/sections/contact-form-section";
 import { ContactSupportProcess } from "@/components/sections/contact-support-process";
+import { ContactResources } from "@/components/sections/contact-resources";
 import { ContactFaq } from "@/components/sections/contact-faq";
 import { ContactCta } from "@/components/sections/contact-cta";
 import {
@@ -49,6 +50,7 @@ export default function ContactUsPage() {
       <ContactHelpOptions />
       <ContactFormSection />
       <ContactSupportProcess />
+      <ContactResources />
       <ContactFaq />
       <ContactCta />
     </PageShell>
