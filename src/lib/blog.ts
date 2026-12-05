@@ -197,12 +197,12 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   {
     slug: "sky-glass-iptv-reseller-panel",
     path: "/sky-glass-iptv-reseller-panel/",
-    title: "Get Sky Glass IPTV Reseller Panel | Become IPTV Reseller UK",
+    title: "Sky Glass IPTV Reseller Panel | Become IPTV Reseller in UK",
     shortTitle: "Reseller Panel",
     excerpt:
-      "Explore the Sky Glass IPTV reseller panel, credit system, customer account management, and how to become an IPTV reseller in the UK.",
+      "Become a Sky Glass IPTV reseller with a private IPTV reseller panel. Start with 120 credits, manage subscriptions & renewals & use credits with no time limit",
     description:
-      "Explore the Sky Glass IPTV reseller panel, learn how IPTV reseller credits work & manage customer accounts in IPTV Reseller Panel. Become IPTV Reseller UK",
+      "Become a Sky Glass IPTV reseller with a private IPTV reseller panel. Start with 120 credits, manage subscriptions & renewals & use credits with no time limit",
     image: "/sky-glass-iptv-reseller-panel-thumbnail-v2.png",
     imageAlt: "Sky Glass IPTV reseller panel — start your UK business",
     keywords: [

@@ -25,88 +25,110 @@ const CREDIT_ROWS = [
   { duration: "12 Months", credits: "12 Credits" },
 ] as const;
 
-const COMBO_ROWS = [
-  { type: "1 Month", accounts: "120", total: "120" },
-  { type: "3 Months", accounts: "40", total: "120" },
-  { type: "6 Months", accounts: "20", total: "120" },
-  { type: "12 Months", accounts: "10", total: "120" },
-] as const;
-
 const FEATURES = [
   {
-    title: "Create customer accounts",
-    body: "Create eligible customer accounts for the subscription options available to your reseller account. Select the supported duration, create the account, then provide login information and setup instructions for a compatible IPTV player.",
+    title: "Create Customer Accounts",
+    body: "Create eligible customer subscriptions through the reseller panel using the required number of credits. Check the subscription type and duration before confirming an activation.",
     color: "#FF6B2C",
   },
   {
-    title: "Credit balance management",
-    body: "Check your available balance before creating or renewing customer subscriptions. Always check the credit deduction before confirming an account, especially when managing several customers.",
+    title: "Monitor Your Credit Balance",
+    body: "Review your available credits before creating or renewing customer accounts. This helps you plan your balance and avoid accepting orders without enough credits.",
     color: "#E91E8C",
   },
   {
-    title: "Subscription status and expiry dates",
-    body: "Review account status and expiry dates to identify which customers are active and which subscriptions may need renewal. Use this to organise records and contact customers before expiry.",
+    title: "Check Customer Account Status",
+    body: "Review the account information available in your panel to identify active subscriptions and accounts that may need attention.",
     color: "#7B2FFF",
   },
   {
-    title: "Customer renewals",
-    body: "Locate an existing account, check its status, and apply the appropriate extension using available credits. Confirm the updated expiry date and new subscription period with your customer.",
+    title: "Track Subscription Expiry Dates",
+    body: "Check customer expiry dates and keep your own records of upcoming renewals. This makes it easier to contact customers before their subscription period ends.",
     color: "#2563EB",
   },
   {
-    title: "Centralised account management",
-    body: "Review account information and available credits in one place. Keep track of activations, renewals, and expiry dates without searching through old conversations.",
+    title: "Organise Customer Renewals",
+    body: "Use your available credits to renew eligible customer accounts. Check the required credit amount and account details before processing each renewal.",
     color: "#FF6B2C",
+  },
+  {
+    title: "Manage Your Customer Relationships",
+    body: "You handle customer communication, retail pricing and payments. Keep a clear record of the package and duration each customer has selected.",
+    color: "#E91E8C",
+  },
+  {
+    title: "Support Customer Setup",
+    body: "Once an account is created, share the correct login information privately and guide the customer towards the relevant device installation instructions.",
+    color: "#7B2FFF",
   },
 ] as const;
 
 const WHY_CHOOSE = [
   {
-    title: "Manage multiple customers",
-    body: "Manage eligible customer subscriptions through one dashboard instead of creating and tracking every account manually.",
+    icon: CheckCircle2,
+    title: "A Clear Credit System",
+    body: "The one-credit-per-month structure makes subscription duration easier to calculate. You can estimate the credits required before accepting a customer order.",
   },
   {
-    title: "Offer different subscription durations",
-    body: "The published credit structure supports one, three, six, and twelve-month durations for customers who prefer shorter or longer periods.",
+    icon: CheckCircle2,
+    title: "No Expiry on Unused Credits",
+    body: "Your unused credit balance does not have a time limit. This gives you flexibility when managing customer demand and future renewals.",
   },
   {
-    title: "Organise renewals",
-    body: "Checking expiry dates helps you manage renewal requests and keep customer records up to date.",
+    icon: CheckCircle2,
+    title: "Centralised Account Management",
+    body: "Use one reseller portal to create eligible accounts, check available credits and review customer expiry information.",
   },
   {
-    title: "Control your credit usage",
-    body: "The credit balance helps you monitor your available subscription allocation before accepting new orders.",
+    icon: CheckCircle2,
+    title: "Flexible Customer Pricing",
+    body: "You manage your customer-facing prices and payments. This allows you to build your own pricing structure while considering your credit costs and business expenses.",
   },
   {
-    title: "Build direct customer relationships",
-    body: "Handle customer enquiries, explain available packages, and provide first-line assistance according to your agreement.",
+    icon: CheckCircle2,
+    title: "Suitable for Different Business Sizes",
+    body: "The 120-credit minimum gives new resellers a defined starting point. Established businesses can discuss larger credit requirements with the team.",
+  },
+  {
+    icon: CheckCircle2,
+    title: "Easier Renewal Planning",
+    body: "Account expiry information helps you identify subscriptions that may need renewal and organise customer follow-ups.",
+  },
+  {
+    icon: CheckCircle2,
+    title: "Digital Account Management",
+    body: "Manage routine reseller tasks through the online panel instead of relying on physical stock or manual account-creation requests.",
   },
 ] as const;
 
 const START_STEPS = [
   {
-    title: "Contact the reseller team",
-    body: "Explain that you want to become a reseller. Ask about reseller access, panel options, credit pricing, and opening requirements. Say whether you are starting from scratch or already have customers.",
+    title: "Contact the Reseller Team",
+    body: "Send us a WhatsApp message to express your interest in becoming a Sky Glass IPTV reseller. Tell us whether you are a beginner or already manage a customer base. You can also mention your expected monthly activations.",
   },
   {
-    title: "Confirm the minimum credit requirement",
-    body: "The published minimum purchase is 120 credits. Ask for the current wholesale price and whether any other charges or conditions apply before paying.",
+    title: "Discuss the Credit Requirements",
+    body: "The minimum purchase to create a reseller panel is 120 credits. Ask the team about the current credit price, available account types, top-up arrangements and any applicable conditions.",
   },
   {
-    title: "Understand the credit system",
-    body: "Confirm how credits are deducted for each duration and whether the same conversion applies to every account type and connection option available to your panel.",
+    title: "Confirm the Reseller Terms",
+    body: "Before making a purchase, review the complete arrangement. Confirm the total price of your selected credit balance, how credits are deducted, which subscription types are available, any connection or account restrictions, how additional credits can be purchased, and available reseller support arrangements.",
   },
   {
-    title: "Receive your reseller panel access",
-    body: "Once the arrangement and payment are confirmed, ask for login instructions, balance checks, account creation steps, and renewal guidance.",
+    title: "Receive Your Sky Reseller Portal Access",
+    body: "Once your reseller arrangement has been confirmed, you will receive the required panel access details. Keep your login credentials private and do not share them with unauthorised users.",
   },
   {
-    title: "Test the account creation process",
-    body: "Learn how to create a subscription, find account status, check expiry dates, and confirm duration. Test customer setup instructions on a compatible device.",
+    title: "Learn the Panel Workflow",
+    body: "Before accepting customer orders, become familiar with the main panel functions. Practise checking your credit balance, reviewing the required credits for a subscription and finding account expiry information.",
   },
   {
-    title: "Start managing customer orders",
-    body: "Handle eligible subscription requests and keep records of subscription period, amount charged, activation date, and expiry date for each customer.",
+    title: "Start Managing Customer Subscriptions",
+    body: "When you receive a customer order, confirm the requested subscription duration and applicable account requirements. Use the panel to create the eligible account, then share the customer login information privately.",
+  },
+  {
+    title: "Track Renewals and Grow Your Customer Base",
+    body: "Keep records of customer subscriptions and expiry dates. When a customer wants to renew, check your available balance and apply the required credits. As your customer base grows, discuss additional credit purchases with the reseller team.",
   },
 ] as const;
 
@@ -222,65 +244,73 @@ const COMPARE_ROWS = [
 ] as const;
 
 const TIPS = [
-  "Keep secure customer records of references, durations, payment status, activation dates, and expiry dates — never store passwords or full playlist URLs insecurely.",
-  "Explain subscription period, connections, devices, and players clearly. Avoid promising features or channels that have not been confirmed.",
-  "Track your credits regularly so you do not accept an order without enough balance for activation.",
-  "Prepare clear setup instructions for supported devices that match the actual application and device version.",
-  "Handle renewals properly: confirm duration and payment before applying an extension.",
-  "Protect customer information and use secure communication channels.",
-  "Provide honest support. Do not promise uninterrupted service or guaranteed availability.",
+  "Keep a Customer Subscription Record: Maintain a simple record of each customer's selected duration, activation date and expiry date. This helps you identify upcoming renewals.",
+  "Confirm the Device Before Activation: Ask customers whether they use Firestick, Android TV, Samsung Smart TV, LG TV, iPhone, Windows or another supported device. This helps you direct them towards the correct installation instructions.",
+  "Explain the Subscription Duration Clearly: Tell customers how long their subscription will remain active and when it is due for renewal. Avoid making promises about features or compatibility that have not been confirmed.",
+  "Provide Basic Setup Guidance: Customers may need help entering their account details into a compatible IPTV player. Direct them to the relevant setup guide and ask for the exact error message if something does not work.",
+  "Handle Renewals in Advance: Follow up with customers before their subscription expires. Confirm that they want to continue and check the required credits before processing a renewal.",
 ] as const;
 
 const FAQS: FaqItem[] = [
   {
     id: "what-is",
-    q: "What is a Sky Glass IPTV reseller panel?",
-    a: "It is a management platform that allows approved resellers to create eligible customer subscriptions, check credit balances, review account status, and organise renewals.",
+    q: "What is the Sky Glass IPTV reseller panel?",
+    a: "The Sky Glass IPTV reseller panel is an online management portal for approved resellers. It allows you to create eligible customer subscriptions, check your credit balance and review account status and expiry dates.",
   },
   {
-    id: "credits-needed",
-    q: "How many credits do I need to open a Sky Glass IPTV reseller panel?",
-    a: "The published minimum purchase is 120 credits. Contact the reseller team to confirm the current wholesale price and complete terms.",
+    id: "become-reseller",
+    q: "How can I become a Sky Glass IPTV reseller?",
+    a: "Contact our reseller team through WhatsApp or email. Discuss your expected customer volume, review the available terms and confirm the minimum 120-credit purchase. Once your arrangement is confirmed, you can receive your reseller panel access details.",
+  },
+  {
+    id: "minimum-credits",
+    q: "What is the minimum credit requirement for a reseller panel?",
+    a: "The minimum purchase required to create a Sky Glass IPTV reseller panel is 120 credits. Contact the team to confirm the current price and full purchase terms.",
+  },
+  {
+    id: "credit-system",
+    q: "How does the Sky Glass IPTV reseller credit system work?",
+    a: "One credit provides one month of subscription time. For example, a 3-month subscription uses 3 credits, while a 12-month subscription uses 12 credits. The applicable account type should be checked before activation.",
   },
   {
     id: "expire",
-    q: "Do Sky Glass IPTV reseller credits expire?",
-    a: "The published reseller information states that unused credits do not have a time limit. Customer subscriptions created using those credits have their own expiry dates.",
+    q: "Do unused Sky Glass IPTV reseller credits expire?",
+    a: "No. Unused credits have no time limit under the current credit terms. However, an activated customer subscription has its own duration and expiry date.",
   },
   {
-    id: "twelve",
-    q: "How many credits are needed for a twelve-month IPTV subscription?",
-    a: "Under the published standard credit structure, a twelve-month subscription requires 12 credits. Confirm the account type and connection requirements before activation.",
+    id: "cost",
+    q: "How much does the Sky Glass IPTV reseller panel cost?",
+    a: "The current credit price is provided by the reseller team. Since the minimum purchase is 120 credits, contact us for the latest total price, payment options and applicable terms before purchasing.",
   },
   {
     id: "top-up",
-    q: "Can I purchase more IPTV reseller credits later?",
-    a: "You can contact the reseller team to ask about additional credit purchases, current top-up prices, and the applicable terms.",
+    q: "Can I buy additional reseller credits later?",
+    a: "You can contact the reseller team to ask about additional credit purchases. We can confirm the current top-up process and available options.",
   },
   {
-    id: "retail-prices",
-    q: "Can I set my own IPTV reseller prices in the UK?",
-    a: "Your retail pricing depends on the reseller agreement. Confirm any pricing restrictions or conditions in writing before advertising your packages.",
+    id: "manage",
+    q: "What can I manage through the Sky reseller portal?",
+    a: "You can create eligible customer accounts, check your remaining credits, review account status and expiry dates, and organise customer renewals. Available account options depend on your panel arrangement.",
+  },
+  {
+    id: "subscriptions",
+    q: "How many customer subscriptions can I create with 120 credits?",
+    a: "Under the one-credit-per-month rule, 120 credits represent 120 months of subscription time in total. The number of customers depends on the duration of each account. For example, 120 one-month subscriptions use 120 credits, while ten 12-month subscriptions also use 120 credits.",
+  },
+  {
+    id: "pricing",
+    q: "Can I set my own prices as a Skyglass IPTV reseller?",
+    a: "You manage your customer-facing retail prices and payments. Before setting your prices, calculate your credit costs and other business expenses. Your actual revenue and profit depend on customer demand, pricing and operating costs.",
+  },
+  {
+    id: "technical",
+    q: "Do I need technical experience to use the reseller panel?",
+    a: "Basic familiarity with online dashboards, subscriptions and customer account management is helpful. Before accepting orders, learn how to check credits, create eligible accounts and review expiry dates. Contact the team if you need clarification about the panel workflow.",
   },
   {
     id: "vs-subscription",
-    q: "Is an IPTV reseller panel the same as an IPTV subscription?",
-    a: "No. A reseller panel is used to manage customer accounts and credits. A regular IPTV subscription is used for personal viewing.",
-  },
-  {
-    id: "beginners",
-    q: "Can beginners start an IPTV reseller business?",
-    a: "Beginners can explore reseller arrangements, but they should first understand the credit system, wholesale costs, customer support responsibilities, and applicable legal requirements.",
-  },
-  {
-    id: "profit",
-    q: "Does the Sky Glass IPTV reseller panel guarantee profit?",
-    a: "No. A reseller panel provides account management tools, not guaranteed income. Your results depend on customer demand, wholesale costs, retail pricing, operating expenses, and compliance.",
-  },
-  {
-    id: "get-access",
-    q: "How can I get Sky Glass IPTV reseller access?",
-    a: "Contact the Sky Glass IPTV reseller team, request the current programme details, confirm the 120-credit minimum and wholesale pricing, and review the agreement before purchasing.",
+    q: "What is the difference between a reseller panel and a normal IPTV subscription?",
+    a: "A normal subscription is for personal viewing. A reseller panel is a management tool that allows approved resellers to create and manage eligible customer subscriptions using credits. If you only need personal viewing access, you do not need a reseller panel.",
   },
 ];
 
@@ -309,9 +339,7 @@ export function BlogResellerPanelArticle() {
             Reseller guide
           </p>
           <h1 className="mt-2 text-[26px] font-bold leading-[1.18] tracking-tight text-[#0B0E2C] sm:mt-3 sm:text-[38px] sm:leading-[1.12] lg:text-[42px]">
-            Sky Glass IPTV Reseller Panel: Become IPTV Reseller UK &amp; Start
-            an{" "}
-            <span className="text-gradient-brand">IPTV Reseller Business</span>
+            Sky Glass IPTV Reseller: Start Your Sky IPTV Reseller Business in the UK
           </h1>
           <p className="mt-3 text-[14px] leading-[1.65] text-[#5C607A] sm:mt-4 sm:text-base sm:leading-[1.75]">
             {POST.description}
@@ -330,78 +358,70 @@ export function BlogResellerPanelArticle() {
         <div className="mx-auto mt-8 max-w-3xl space-y-10 sm:mt-12 sm:space-y-14">
           <Prose>
             <p>
-              If you are looking for a Sky Glass IPTV reseller panel, you may
-              want to offer IPTV subscriptions to your own customers without
-              managing the streaming technology yourself. An IPTV reseller panel
-              provides a central place to create customer accounts, manage
-              subscription periods, check available credits, and organise
-              renewals.
+              Become a Sky Glass IPTV reseller and manage customer subscriptions through a dedicated reseller panel. Create eligible customer accounts, use prepaid credits, check account expiry dates and organise renewals from one place.
             </p>
             <p>
-              For anyone planning to enter the IPTV market in the UK, choosing
-              the right reseller IPTV panel is an important first step. You need
-              to understand how the credit system works, what account management
-              options are available, how much you need to invest, and what
-              responsibilities you will have towards your customers.
+              Our Sky Glass IPTV reseller panel is designed for individuals and businesses that want to manage their own customer base. Whether you are starting with a small group of customers or planning to grow an existing subscription business, you can begin with a minimum purchase of 120 credits.
             </p>
             <p>
-              The Sky Glass IPTV reseller panel is designed around a
-              credit-based system. The minimum purchase required to create a
-              reseller panel is 120 credits. Each credit represents one month of
-              subscription time under the published credit structure, and unused
-              credits do not expire.
-            </p>
-            <p>
-              Here is how the panel works, what you should know before joining,
-              and how to get started with an IPTV reseller business.
+              With a simple credit system and no time limit on unused credits, you can plan your customer activations and use your remaining balance when new orders arrive.
             </p>
           </Prose>
 
           <section className="space-y-4">
             <SectionTitle>
-              What Is a Sky Glass IPTV{" "}
-              <span className="text-gradient-brand">Reseller Panel?</span>
+              What Is the Sky Glass IPTV{" "}
+              <span className="text-gradient-brand">Reseller Programme?</span>
             </SectionTitle>
             <div className="glass-card p-5 sm:p-6">
               <Prose>
                 <p>
-                  A Sky Glass IPTV reseller panel is a management platform that
-                  allows approved resellers to create and manage eligible
-                  customer subscriptions.
+                  The Sky Glass IPTV reseller programme gives approved resellers access to a private management panel. You purchase credits and use them to create eligible customer subscriptions.
                 </p>
                 <p>
-                  Instead of handling every subscription request manually, you
-                  use the reseller dashboard to manage routine account
-                  activities. You can check your available credits, create
-                  customer accounts, review subscription status, and organise
-                  renewals.
+                  Instead of handling every activation manually through a support request, you can use the Sky reseller portal to manage routine account tasks, review your credit balance and organise customer renewals.
                 </p>
                 <p>
-                  An IPTV reseller panel is different from a normal IPTV viewing
-                  account. Your reseller login gives you access to account
-                  management features, while your customers receive their own
-                  subscription details for watching through a compatible IPTV
-                  player.
+                  As a reseller, you manage your customer relationships, decide your retail prices and handle customer payments. The reseller panel provides the account-management tools needed for your subscription workflow.
                 </p>
+                <p className="mb-2 font-semibold text-[#0B0E2C]">It is suitable for:</p>
+                <ul className="space-y-1.5 text-[14px] leading-[1.7] text-[#5C607A] sm:text-[15px] sm:leading-[1.8]">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#7B2FFF]" strokeWidth={2} aria-hidden />
+                    <span>Beginners who want to start with a manageable customer base.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#7B2FFF]" strokeWidth={2} aria-hidden />
+                    <span>Existing IPTV businesses looking for another service to offer.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#7B2FFF]" strokeWidth={2} aria-hidden />
+                    <span>Online sellers who manage subscription-based products.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#7B2FFF]" strokeWidth={2} aria-hidden />
+                    <span>Small businesses handling customer renewals.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#7B2FFF]" strokeWidth={2} aria-hidden />
+                    <span>Experienced resellers who need a central account-management panel.</span>
+                  </li>
+                </ul>
               </Prose>
             </div>
           </section>
 
           <section className="space-y-4">
             <SectionTitle>
-              How Does the IPTV Reseller Panel{" "}
-              <span className="text-gradient-brand">Work?</span>
+              How Does the Sky Glass IPTV Reseller{" "}
+              <span className="text-gradient-brand">Credit System Work?</span>
             </SectionTitle>
             <Prose>
               <p>
-                The Sky Glass IPTV reseller system uses credits to manage
-                customer subscriptions. You purchase a credit balance and use
-                those credits when creating eligible customer accounts or
-                extending existing subscriptions.
+                The Sky Glass IPTV credit system is used to create eligible customer subscriptions and extend their duration.
               </p>
               <p>
-                Under the published standard credit structure, one credit
-                represents one month of subscription time.
+                One credit provides one month of subscription time. When you activate a customer account, the required credits are deducted from your available balance.
               </p>
             </Prose>
             <div className="glass-card overflow-hidden">
@@ -410,7 +430,7 @@ export function BlogResellerPanelArticle() {
                   <thead>
                     <tr className="border-b border-[#0B0E2C]/10 bg-[rgba(11,14,44,0.02)]">
                       <th className="px-4 py-3 text-[12px] font-bold uppercase tracking-wide text-[#5C607A] sm:px-5 sm:text-[13px]">
-                        Customer subscription
+                        Subscription duration
                       </th>
                       <th className="px-4 py-3 text-[12px] font-bold uppercase tracking-wide text-[#5C607A] sm:px-5 sm:text-[13px]">
                         Credits required
@@ -435,68 +455,45 @@ export function BlogResellerPanelArticle() {
                 </table>
               </div>
             </div>
-            <p className="text-[14px] leading-[1.65] text-[#5C607A] sm:text-[15px]">
-              For example, if you have 120 credits available, you could use them
-              for different combinations of subscription durations.
-            </p>
-            <div className="glass-card overflow-hidden">
-              <div className="overflow-x-auto">
-                <table className="w-full min-w-[420px] text-left">
-                  <thead>
-                    <tr className="border-b border-[#0B0E2C]/10 bg-[rgba(11,14,44,0.02)]">
-                      <th className="px-4 py-3 text-[12px] font-bold uppercase tracking-wide text-[#5C607A] sm:px-5 sm:text-[13px]">
-                        Subscription type
-                      </th>
-                      <th className="px-4 py-3 text-[12px] font-bold uppercase tracking-wide text-[#5C607A] sm:px-5 sm:text-[13px]">
-                        Number of accounts
-                      </th>
-                      <th className="px-4 py-3 text-[12px] font-bold uppercase tracking-wide text-[#5C607A] sm:px-5 sm:text-[13px]">
-                        Total credits
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {COMBO_ROWS.map((row) => (
-                      <tr
-                        key={row.type}
-                        className="border-b border-[#0B0E2C]/8 last:border-b-0"
-                      >
-                        <td className="px-4 py-3 text-[13px] font-semibold text-[#0B0E2C] sm:px-5 sm:text-[14px]">
-                          {row.type}
-                        </td>
-                        <td className="px-4 py-3 text-[13px] text-[#5C607A] sm:px-5 sm:text-[14px]">
-                          {row.accounts}
-                        </td>
-                        <td className="px-4 py-3 text-[13px] font-bold text-gradient-brand sm:px-5 sm:text-[14px]">
-                          {row.total}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+            <Prose>
+              <p>
+                For example, if a customer chooses a 6-month subscription, you use 6 credits for that eligible account. A 12-month subscription uses 12 credits.
+              </p>
+              <p>
+                The exact account type and any connection requirements should always be checked in the panel before activation.
+              </p>
+            </Prose>
+            <div className="glass-card space-y-3 p-5 sm:p-6">
+              <h3 className="text-[16px] font-bold text-[#0B0E2C] sm:text-[17px]">
+                Do Unused Reseller Credits Expire?
+              </h3>
+              <p className="text-[14px] leading-[1.7] text-[#5C607A] sm:text-[15px] sm:leading-[1.8]">
+                No. Unused reseller credits have no time limit under the current credit terms.
+              </p>
+              <p className="text-[14px] leading-[1.7] text-[#5C607A] sm:text-[15px] sm:leading-[1.8]">
+                You can keep your remaining balance and use it for eligible future activations or renewals. However, remember that once credits are used to activate a customer subscription, that customer's subscription has its own duration and expiry date.
+              </p>
             </div>
-            <div className="glass-card flex items-start gap-3 p-4 ring-1 ring-[#FF6B2C]/20 sm:p-5">
-              <ShieldAlert
-                className="mt-0.5 h-5 w-5 shrink-0 text-[#FF6B2C]"
-                strokeWidth={2}
-                aria-hidden
-              />
-              <p className="text-[13px] leading-[1.65] text-[#5C607A] sm:text-[14px]">
-                Your unused reseller credits do not expire under the published
-                terms, but once credits are used to activate a customer
-                subscription, that customer’s access has its own expiry date.
-                Check the account type and connection requirements in your panel
-                before activating a subscription.
+            <div className="glass-card space-y-3 p-5 sm:p-6">
+              <h3 className="text-[16px] font-bold text-[#0B0E2C] sm:text-[17px]">
+                Can I Purchase More Credits Later?
+              </h3>
+              <p className="text-[14px] leading-[1.7] text-[#5C607A] sm:text-[15px] sm:leading-[1.8]">
+                Contact our reseller team to ask about additional credit purchases and the current top-up process. We can confirm the available options and pricing before you place another order.
               </p>
             </div>
           </section>
 
           <section className="space-y-4">
             <SectionTitle>
-              Sky Glass IPTV Reseller Panel{" "}
-              <span className="text-gradient-brand">Features</span>
+              What Can You Manage Through the Sky{" "}
+              <span className="text-gradient-brand">Reseller Portal?</span>
             </SectionTitle>
+            <Prose>
+              <p>
+                The Sky Glass IPTV reseller portal provides account-management features to help you handle routine customer tasks.
+              </p>
+            </Prose>
             <div className="space-y-3 sm:space-y-4">
               {FEATURES.map((item, index) => (
                 <div
@@ -526,15 +523,15 @@ export function BlogResellerPanelArticle() {
 
           <section className="space-y-4">
             <SectionTitle>
-              Why Choose a Reseller IPTV Panel for the{" "}
-              <span className="text-gradient-brand">UK Market?</span>
+              Main Benefits of Becoming an IPTV Sky Glass{" "}
+              <span className="text-gradient-brand">Reseller</span>
             </SectionTitle>
             <Prose>
               <p>
-                The UK has customers with different viewing preferences,
-                devices, and subscription requirements. A reseller panel can
-                help with account management, but it does not remove your
-                responsibility for customer service.
+                Choosing a reseller programme should be about more than receiving panel access. You also need a clear credit structure and a practical way to manage customer subscriptions.
+              </p>
+              <p>
+                Here are the main benefits of the Skyglass IPTV reseller arrangement.
               </p>
             </Prose>
             <ul className="space-y-2.5">
@@ -563,13 +560,11 @@ export function BlogResellerPanelArticle() {
 
           <section className="space-y-4">
             <SectionTitle>
-              How to Become a Sky Glass IPTV{" "}
-              <span className="text-gradient-brand">Reseller?</span>
+              How to Become a Skyglass IPTV{" "}
+              <span className="text-gradient-brand">Reseller</span>
             </SectionTitle>
             <p className="text-[14px] leading-[1.65] text-[#5C607A] sm:text-[15px]">
-              Getting started involves more than purchasing credits. Understand
-              the panel, confirm commercial terms, and know how customer
-              accounts will be managed before promoting subscriptions.
+              Getting started involves a few straightforward steps. Before purchasing credits, discuss your expected customer volume and confirm the current reseller terms.
             </p>
             <div className="space-y-3 sm:space-y-4">
               {START_STEPS.map((step, index) => (
@@ -582,7 +577,7 @@ export function BlogResellerPanelArticle() {
                   </span>
                   <div className="min-w-0">
                     <h3 className="text-[15px] font-bold text-[#0B0E2C] sm:text-[16px]">
-                      Step {index + 1}. {step.title}
+                      {step.title}
                     </h3>
                     <p className="mt-1.5 text-[13px] leading-[1.65] text-[#5C607A] sm:text-[14px]">
                       {step.body}
@@ -806,20 +801,20 @@ export function BlogResellerPanelArticle() {
 
           <section className="space-y-4">
             <SectionTitle>
-              Tips for Managing an IPTV Reseller{" "}
-              <span className="text-gradient-brand">Business</span>
+              How Should You Manage Your IPTV Reseller{" "}
+              <span className="text-gradient-brand">Customers?</span>
             </SectionTitle>
+            <Prose>
+              <p>
+                A good reseller business needs organised customer communication. The panel helps with account management, but your customer records and support process are equally important.
+              </p>
+            </Prose>
             <ul className="space-y-2.5">
               {TIPS.map((tip) => (
                 <li
                   key={tip}
-                  className="glass-card flex items-start gap-2.5 p-3.5 sm:p-4"
+                  className="glass-card p-3.5 sm:p-4"
                 >
-                  <CheckCircle2
-                    className="mt-0.5 h-4 w-4 shrink-0 text-[#E91E8C]"
-                    strokeWidth={2}
-                    aria-hidden
-                  />
                   <span className="text-[13px] leading-snug text-[#5C607A] sm:text-[14px]">
                     {tip}
                   </span>
@@ -838,30 +833,18 @@ export function BlogResellerPanelArticle() {
 
           <section className="space-y-4">
             <SectionTitle>
-              <span className="text-gradient-brand">Conclusion</span>
+              <span className="text-gradient-brand">Start Your Sky Glass IPTV Reseller Business Today</span>
             </SectionTitle>
             <div className="glass-card space-y-3 p-5 sm:space-y-4 sm:p-6">
               <Prose>
                 <p>
-                  An IPTV reseller panel can make it easier to manage customer
-                  subscriptions, credits, and renewals through one central
-                  dashboard. If you are considering the Sky Glass IPTV reseller
-                  option, start by understanding the credit system and
-                  confirming the current commercial terms.
+                  Ready to become a Sky Glass IPTV reseller? Contact our team to discuss the reseller panel, minimum 120-credit requirement and current credit pricing.
                 </p>
                 <p>
-                  The published programme requires a minimum purchase of 120
-                  credits, with one credit representing one month of
-                  subscription time under the standard structure. Unused credits
-                  do not expire, while customer subscriptions have their own
-                  expiry dates.
+                  Whether you are starting with a small customer base or planning a larger reseller operation, we can explain the available account-management process and help you understand the next steps.
                 </p>
                 <p>
-                  Before joining, confirm the wholesale price, account options,
-                  connection limits, panel features, support arrangements,
-                  refund conditions, and content authorisation. Once these
-                  details are clear, you can decide whether the reseller
-                  arrangement fits your business plans.
+                  Start with 120 credits. Manage customer accounts. Organise renewals through your Sky reseller portal.
                 </p>
               </Prose>
             </div>

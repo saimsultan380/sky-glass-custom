@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
 import { PageShell } from "@/components/layout/page-shell";
 import { ResellerHero } from "@/components/sections/reseller-hero";
-import { ResellerFeatures } from "@/components/sections/reseller-features";
+import { ResellerProgramSection } from "@/components/sections/reseller-program-section";
 import { ResellerPackages } from "@/components/sections/reseller-packages";
 import { ResellerCredits } from "@/components/sections/reseller-credits";
+import { ResellerFeatures } from "@/components/sections/reseller-features";
+import { ResellerBenefits } from "@/components/sections/reseller-benefits";
 import { ResellerSteps } from "@/components/sections/reseller-steps";
-import { ResellerResponsibilities } from "@/components/sections/reseller-responsibilities";
+import { ResellerCustomerManagement } from "@/components/sections/reseller-customer-management";
+import { ResellerComparison } from "@/components/sections/reseller-comparison";
+import { ResellerWhyChoose } from "@/components/sections/reseller-why-choose";
+import { ResellerSupport } from "@/components/sections/reseller-support";
 import { ResellerFaq } from "@/components/sections/reseller-faq";
 import { ResellerCta } from "@/components/sections/reseller-cta";
 import {
@@ -49,11 +54,16 @@ export default function ResellerPanelPage() {
   return (
     <PageShell path={siteRoutes.reseller} className="flex flex-col">
       <ResellerHero />
+      <ResellerProgramSection />
+      <ResellerPackages />
       <ResellerCredits />
       <ResellerFeatures />
-      <ResellerPackages />
+      <ResellerBenefits />
       <ResellerSteps />
-      <ResellerResponsibilities />
+      <ResellerCustomerManagement />
+      <ResellerComparison />
+      <ResellerWhyChoose />
+      <ResellerSupport />
       <ResellerFaq />
       <ResellerCta />
     </PageShell>

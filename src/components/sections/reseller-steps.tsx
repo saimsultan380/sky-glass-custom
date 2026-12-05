@@ -1,38 +1,40 @@
 import { Container } from "@/components/layout/container";
-import { MessageCircle, FileText, KeyRound, UserPlus } from "lucide-react";
 
 const steps = [
   {
-    number: "01",
-    title: "Describe Your Plans",
+    title: "Contact the Reseller Team",
     description:
-      "Tell the reseller team about your expected customer volume and subscription durations.",
-    icon: MessageCircle,
-    color: "#FF6B2C",
+      "Send us a WhatsApp message to express your interest in becoming a Sky Glass IPTV reseller. Tell us whether you are a beginner or already manage a customer base. You can also mention your expected monthly activations.",
   },
   {
-    number: "02",
-    title: "Review the Terms",
+    title: "Discuss the Credit Requirements",
     description:
-      "Confirm the purchase price for at least 120 credits, available account types and support arrangements.",
-    icon: FileText,
-    color: "#E91E8C",
+      "The minimum purchase to create a reseller panel is 120 credits. Ask the team about the current credit price, available account types, top-up arrangements and any applicable conditions.",
   },
   {
-    number: "03",
-    title: "Receive Panel Access",
+    title: "Confirm the Reseller Terms",
     description:
-      "Once your arrangement is confirmed, use the supplied credentials to sign in.",
-    icon: KeyRound,
-    color: "#7B2FFF",
+      "Before making a purchase, review the complete arrangement. Confirm the total price of your selected credit balance, how credits are deducted, which subscription types are available, any connection or account restrictions, how additional credits can be purchased, and available reseller support arrangements.",
   },
   {
-    number: "04",
-    title: "Learn the Workflow",
+    title: "Receive Your Sky Reseller Portal Access",
     description:
-      "Practise checking the required credits, creating an eligible account and finding its expiry date before accepting customer orders.",
-    icon: UserPlus,
-    color: "#2563EB",
+      "Once your reseller arrangement has been confirmed, you will receive the required panel access details. Keep your login credentials private and do not share them with unauthorised users.",
+  },
+  {
+    title: "Learn the Panel Workflow",
+    description:
+      "Before accepting customer orders, become familiar with the main panel functions. Practise checking your credit balance, reviewing the required credits for a subscription and finding account expiry information.",
+  },
+  {
+    title: "Start Managing Customer Subscriptions",
+    description:
+      "When you receive a customer order, confirm the requested subscription duration and applicable account requirements. Use the panel to create the eligible account, then share the customer login information privately.",
+  },
+  {
+    title: "Track Renewals and Grow Your Customer Base",
+    description:
+      "Keep records of customer subscriptions and expiry dates. When a customer wants to renew, check your available balance and apply the required credits. As your customer base grows, discuss additional credit purchases with the reseller team.",
   },
 ];
 
@@ -40,75 +42,34 @@ export function ResellerSteps() {
   return (
     <section className="border-b border-[#0B0E2C]/10 bg-transparent py-10 sm:py-16 lg:py-24">
       <Container>
-        <div className="text-center">
-          <h2 className="text-[26px] font-bold leading-[1.2] tracking-tight text-[#0B0E2C] sm:text-[38px] sm:leading-[1.12] lg:text-[44px]">
-            How to Get{" "}
-            <span className="text-gradient-brand">Started</span>
-          </h2>
-        </div>
+        <div className="mx-auto max-w-6xl">
+          <div className="text-center">
+            <h2 className="text-[26px] font-bold leading-[1.2] tracking-tight text-[#0B0E2C] sm:text-[38px] sm:leading-[1.12] lg:text-[44px]">
+              How to Become a Skyglass IPTV{" "}
+              <span className="text-gradient-brand">Reseller</span>
+            </h2>
+            <p className="mx-auto mt-4 max-w-3xl text-[14px] leading-[1.6] text-[#5C607A] sm:mt-6 sm:text-base sm:leading-[1.75]">
+              Getting started involves a few straightforward steps. Before purchasing credits, discuss your expected customer volume and confirm the current reseller terms.
+            </p>
+          </div>
 
-        <div className="mt-20 hidden lg:block">
-          <div className="relative grid grid-cols-4 gap-8">
-            <div className="absolute left-[12.5%] right-[12.5%] top-[40px] h-[2px] bg-gradient-to-r from-[#FF6B2C] via-[#E91E8C] to-[#2563EB] opacity-20" />
-
-            {steps.map((step) => {
-              const Icon = step.icon;
-              return (
-                <div
-                  key={step.number}
-                  className="relative flex flex-col items-center text-center"
-                >
-                  <div
-                    className="relative z-10 flex h-[80px] w-[80px] items-center justify-center rounded-full glass-card"
-                    style={{ color: step.color }}
-                  >
-                    <Icon className="h-8 w-8" />
-                    <div className="absolute -right-2 -top-2 flex h-8 w-8 items-center justify-center rounded-full bg-[#0B0E2C] text-[13px] font-bold text-white">
-                      {step.number}
-                    </div>
-                  </div>
-                  <h3 className="mt-8 text-xl font-bold text-[#0B0E2C]">
+          <div className="mt-8 grid gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+            {steps.map((step) => (
+              <article
+                key={step.title}
+                className="group relative flex flex-col overflow-hidden glass-card card-hover-lift p-5 hover:-translate-y-1 sm:p-6"
+              >
+                <div className="relative z-10 flex h-full flex-1 flex-col">
+                  <h3 className="text-[17px] font-bold text-[#0B0E2C] sm:text-[18px]">
                     {step.title}
                   </h3>
-                  <p className="mt-4 text-base leading-relaxed text-[#5C607A]">
+                  <p className="mt-3 flex-1 text-[14px] leading-[1.6] text-[#5C607A] sm:text-[15px] sm:leading-[1.7]">
                     {step.description}
                   </p>
                 </div>
-              );
-            })}
+              </article>
+            ))}
           </div>
-        </div>
-
-        <div className="mt-6 grid gap-4 sm:mt-12 sm:gap-6 lg:hidden">
-          {steps.map((step) => {
-            const Icon = step.icon;
-            return (
-              <div
-                key={step.number}
-                className="relative flex flex-col gap-3 overflow-hidden glass-card p-5 sm:flex-row sm:items-center sm:gap-6 sm:p-8"
-              >
-                <div
-                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[20px] glass-card sm:h-20 sm:w-20"
-                  style={{ color: step.color }}
-                >
-                  <Icon className="h-4 w-4 sm:h-10 sm:w-10" />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center gap-2 sm:gap-3">
-                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#0B0E2C] text-[10px] font-bold text-white sm:h-6 sm:w-6 sm:text-[11px]">
-                      {step.number}
-                    </span>
-                    <h3 className="text-base font-bold text-[#0B0E2C] sm:text-xl">
-                      {step.title}
-                    </h3>
-                  </div>
-                  <p className="mt-1.5 text-[14px] leading-[1.55] text-[#5C607A] sm:mt-3 sm:text-base sm:leading-relaxed">
-                    {step.description}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
         </div>
       </Container>
     </section>

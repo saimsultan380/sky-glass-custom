@@ -10,28 +10,28 @@ const features = [
   {
     title: "Create Customer Accounts",
     description:
-      "Use the panel to create eligible customer accounts for the subscription types available to your panel.",
+      "Create eligible customer subscriptions through the reseller panel using the required number of credits. Check the subscription type and duration before confirming an activation.",
     icon: UserPlus,
     color: "#E91E8C",
   },
   {
-    title: "Check Credit Balance",
+    title: "Monitor Your Credit Balance",
     description:
-      "Review your available credits before activating or renewing customer subscriptions.",
+      "Review your available credits before creating or renewing customer accounts. This helps you plan your balance and avoid accepting orders without enough credits.",
     icon: Wallet,
     color: "#FF6B2C",
   },
   {
-    title: "Account Status & Expiry",
+    title: "Track Subscription Expiry Dates",
     description:
-      "Review account status and expiry dates so you know when renewals may be needed.",
+      "Check customer expiry dates and keep your own records of upcoming renewals. This makes it easier to contact customers before their subscription period ends.",
     icon: CalendarClock,
     color: "#2563EB",
   },
   {
-    title: "Organise Renewals",
+    title: "Organise Customer Renewals",
     description:
-      "Use panel records to help organise renewals as your customer base grows.",
+      "Use your available credits to renew eligible customer accounts. Check the required credit amount and account details before processing each renewal.",
     icon: RefreshCw,
     color: "#7B2FFF",
   },
@@ -43,19 +43,14 @@ export function ResellerFeatures() {
       <Container>
         <div className="mx-auto max-w-3xl text-center sm:text-left">
           <h2 className="text-[26px] font-bold leading-[1.2] tracking-tight text-[#0B0E2C] sm:text-[38px] sm:leading-[1.12] lg:text-[44px]">
-            What Can I Do in the{" "}
-            <span className="text-gradient-brand">Panel?</span>
+            What Can You Manage Through the Sky{" "}
+            <span className="text-gradient-brand">Reseller Portal?</span>
           </h2>
           <p className="mt-4 text-[14px] leading-[1.6] text-[#5C607A] sm:mt-6 sm:text-base sm:leading-[1.75]">
-            Use the panel to create eligible customer accounts, check your
-            credit balance and review account status and expiry dates. It can
-            also help you organise renewals as your customer base grows.
+            The Sky Glass IPTV reseller portal provides account-management features to help you handle routine customer tasks.
           </p>
           <p className="mt-2 text-[14px] leading-[1.6] text-[#5C607A] sm:mt-4 sm:text-base sm:leading-[1.75]">
-            You handle your customer relationships, retail pricing and
-            payments. Give customers accurate information about their plan,
-            device setup, account duration and simultaneous connection
-            allowance.
+            The panel supports account management, while your customer service helps create a better experience for your buyers.
           </p>
         </div>
 

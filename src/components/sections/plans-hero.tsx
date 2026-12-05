@@ -17,16 +17,17 @@ export function PlansHero() {
               variant="hero"
               className="max-w-[640px] text-[24px] font-bold leading-[1.18] tracking-tight text-[#0B0E2C] sm:text-4xl sm:leading-[1.12] md:text-[42px] lg:text-[46px]"
             >
-              Sky Glass IPTV Subscription Plans and{" "}
-              <span className="text-gradient-brand">UK Pricing</span>
+              Sky Glass IPTV Subscription: Buy 12 Month Skyglass IPTV UK Subscription at{" "}
+              <span className="text-gradient-brand">£3.75/month</span>
             </BlurReveal>
 
             <BlurReveal variant="text" delay={0.1}>
               <div className="mt-3 max-w-[560px] space-y-2 text-[13px] leading-[1.55] text-[#5C607A] sm:mt-6 sm:space-y-3 sm:text-base sm:leading-[1.75]">
                 <p>
-                  This page helps you choose a package and duration. Check the
-                  full-period price, the current content you want, your device
-                  and the number of people who need to watch at once.
+                  Looking for a flexible Sky Glass IPTV subscription in the UK? Explore Standard and Premium plans with different subscription durations, access to available live TV and on-demand entertainment, and support for popular streaming devices.
+                </p>
+                <p>
+                  Whether you want a short-term plan or a longer subscription, Sky Glass IPTV makes it easier to compare your options. Request a 24-hour Sky Glass IPTV free trial before purchasing and check the service on your own device and internet connection.
                 </p>
               </div>
             </BlurReveal>
@@ -38,11 +39,11 @@ export function PlansHero() {
                   className="inline-flex min-h-[48px] w-full items-center justify-center gap-1.5 rounded-[20px] bg-gradient-brand px-2 py-2.5 text-center text-[11px] font-semibold leading-snug text-white sm:w-auto sm:gap-2 sm:px-6 sm:py-3 sm:text-[14px]"
                 >
                   <Tag className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" strokeWidth={2} aria-hidden />
-                  <span>Compare prices</span>
+                  <span>Explore Sky Glass IPTV Plans</span>
                 </a>
 
                 <a
-                  href={whatsappUrl("Ask about a Sky Glass IPTV plan")}
+                  href={whatsappUrl("I want to request a 24-hour Sky Glass IPTV free trial")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="border-gradient-brand inline-flex min-h-[48px] w-full items-center justify-center gap-1.5 rounded-[20px] px-2 py-2.5 text-center text-[11px] font-semibold leading-snug sm:w-auto sm:gap-2 sm:px-6 sm:py-3 sm:text-[14px]"
@@ -52,7 +53,7 @@ export function PlansHero() {
                     strokeWidth={2}
                     aria-hidden
                   />
-                  <span className="text-gradient-brand">Ask About a Plan</span>
+                  <span className="text-gradient-brand">Request Your 24-Hour Free Trial</span>
                 </a>
               </div>
             </BlurReveal>

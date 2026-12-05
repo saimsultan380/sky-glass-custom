@@ -239,9 +239,9 @@ export function breadcrumbJsonLd(crumbs: BreadcrumbCrumb[]) {
 /** Exact SERP titles (shown in Google + browser tab) */
 export const pageTitles = {
   home: "Sky Glass IPTV: Buy Premium Skyglass IPTV Subscription in UK",
-  subscriptionPlans: "Sky Glass Subscription UK | IPTV Plans & Pricing",
+  subscriptionPlans: "Sky Glass IPTV Subscription: Buy Premium UK IPTV Subscription",
   installationGuide: "Sky Glass App Download & Installation Guide UK",
-  resellerPanel: "IPTV Reseller Panel UK | Credits & Account Management",
+  resellerPanel: "Sky Glass IPTV Reseller Panel | Become IPTV Reseller in UK",
   blog: "Sky Glass IPTV Blog | Guides & Updates",
   contactUs: "Contact Sky Glass IPTV Support for Account Activation & Setup",
 } as const;
@@ -249,11 +249,11 @@ export const pageTitles = {
 export const pageDescriptions = {
   home: siteConfig.description,
   subscriptionPlans:
-    "Compare Sky Glass IPTV subscription plans in the UK. See Standard and Premium prices, including 12 months of Standard for £45, and check what your plan includes.",
+    "Get a Sky Glass IPTV subscription in the UK. Compare Sky Glass IPTV plans, check prices, explore Standard and Premium options & request a 24-hour free trial",
   installationGuide:
     "Install the Sky Glass app on Firestick and Android with Downloader code 9557305. Find player guidance for smart TVs, iOS, Windows, Mac, Roku and more.",
   resellerPanel:
-    "Learn about the Sky Glass IPTV reseller panel for UK customers. Start with 120 credits, manage subscriptions and renewals, and use credits with no time limit.",
+    "Become a Sky Glass IPTV reseller with a private IPTV reseller panel. Start with 120 credits, manage subscriptions & renewals & use credits with no time limit",
   blog: "Read Sky Glass IPTV guides and updates for UK viewers, including setup tips, plan advice and device help.",
   contactUs:
     "Contact Sky Glass IPTV for Sky Glass app download, 24-hour free trial, subscription help, installation, troubleshooting, renewals and reseller enquiries.",
