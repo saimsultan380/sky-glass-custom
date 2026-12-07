@@ -26,21 +26,21 @@ export function BritishIptvHero() {
       >
         <div className="grid items-center gap-4 sm:gap-8 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] lg:gap-10 xl:gap-14">
           <div className="order-1 min-w-0">
-            <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-gradient-brand sm:text-[13px]">
-              Buy British IPTV &amp; Activate IPTV UK Subscription from Best
-              IPTV Provider UK
-            </p>
-
             <BlurReveal
               as="h1"
               variant="hero"
-              className="mt-2.5 max-w-[660px] text-[24px] font-bold leading-[1.18] tracking-tight text-[#0B0E2C] sm:text-4xl sm:leading-[1.12] md:text-[42px] lg:text-[44px]"
+              className="max-w-[660px] text-[24px] font-bold leading-[1.18] tracking-tight text-[#0B0E2C] sm:text-4xl sm:leading-[1.12] md:text-[42px] lg:text-[44px]"
             >
-              Enjoy British IPTV - #1 UK IPTV Service - with{" "}
+              Buy British IPTV &amp; Activate IPTV UK Subscription from{" "}
               <span className="text-gradient-brand">
-                Live TV, Sports &amp; Entertainment
+                Best IPTV Provider UK
               </span>
             </BlurReveal>
+
+            <p className="mt-3 max-w-[620px] text-[16px] font-bold leading-[1.4] text-[#0B0E2C] sm:mt-4 sm:text-[20px]">
+              Enjoy British IPTV - #1 UK IPTV Service - with Live TV, Sports
+              &amp; Entertainment
+            </p>
 
             <BlurReveal variant="text" delay={0.1}>
               <div className="mt-3 max-w-[600px] space-y-2.5 text-[13px] leading-[1.55] text-[#5C607A] sm:mt-5 sm:space-y-3 sm:text-base sm:leading-[1.75]">
