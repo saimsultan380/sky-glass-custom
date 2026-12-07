@@ -12,6 +12,7 @@ import { siteRoutes } from "@/lib/routes";
 
 const NAV_LINKS = [
   { label: "Home", href: siteRoutes.home },
+  { label: "British IPTV", href: siteRoutes.britishIptv },
   { label: "Pricing", href: siteRoutes.plans },
   { label: "Installation Guide", href: siteRoutes.installation },
   { label: "Reseller", href: siteRoutes.reseller },
@@ -99,7 +100,7 @@ export function Header() {
                   <BrandLogo priority heightClassName="h-8 sm:h-10" />
                 </Link>
 
-                <div className="hidden items-center gap-8 lg:flex">
+                <div className="hidden items-center gap-5 xl:gap-7 lg:flex">
                   {NAV_LINKS.map((link) => {
                     const active = isActivePath(pathname, link.href);
                     return (

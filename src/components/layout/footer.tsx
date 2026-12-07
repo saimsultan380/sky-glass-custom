@@ -12,6 +12,7 @@ import { siteRoutes } from "@/lib/routes";
 const FOOTER_LINKS = {
   service: [
     { label: "Home", href: siteRoutes.home },
+    { label: "British IPTV", href: siteRoutes.britishIptv },
     { label: "Pricing", href: siteRoutes.plans },
     { label: "Installation Guide", href: siteRoutes.installation },
     { label: "Reseller", href: siteRoutes.reseller },

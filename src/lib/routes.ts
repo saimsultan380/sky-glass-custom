@@ -1,6 +1,7 @@
 /** Canonical app paths — always trailing-slash. */
 export const siteRoutes = {
   home: "/sky-glass-iptv/",
+  britishIptv: "/british-iptv/",
   plans: "/iptv-plans/",
   installation: "/iptv-installation/",
   reseller: "/iptv-reseller/",

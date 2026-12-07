@@ -66,6 +66,12 @@ export const sitePages = [
     changeFrequency: "weekly" as const,
   },
   {
+    path: "/british-iptv/",
+    name: "British IPTV",
+    priority: 0.9,
+    changeFrequency: "weekly" as const,
+  },
+  {
     path: "/iptv-plans/",
     name: "Pricing",
     priority: 0.9,
@@ -239,6 +245,7 @@ export function breadcrumbJsonLd(crumbs: BreadcrumbCrumb[]) {
 /** Exact SERP titles (shown in Google + browser tab) */
 export const pageTitles = {
   home: "Sky Glass IPTV: Buy Premium Skyglass IPTV Subscription in UK",
+  britishIptv: "British IPTV | Buy Premium UK IPTV Subscription - 70% Off",
   subscriptionPlans: "Sky Glass IPTV Subscription: Buy Premium UK IPTV Subscription",
   installationGuide: "Sky Glass App Download & Installation Guide UK",
   resellerPanel: "Sky Glass IPTV Reseller Panel | Become IPTV Reseller in UK",
@@ -248,6 +255,8 @@ export const pageTitles = {
 
 export const pageDescriptions = {
   home: siteConfig.description,
+  britishIptv:
+    "Get British IPTV with flexible IPTV subscription UK plans, quality UK IPTV streaming, live entertainment & compatible devices. Start your free trial IPTV UK!",
   subscriptionPlans:
     "Get a Sky Glass IPTV subscription in the UK. Compare Sky Glass IPTV plans, check prices, explore Standard and Premium options & request a 24-hour free trial",
   installationGuide:
